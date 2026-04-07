@@ -1,0 +1,6 @@
+@WalletDemo_HostAddress = http://localhost:5265
+
+GET {{WalletDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
